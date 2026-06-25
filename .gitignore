@@ -16,6 +16,14 @@
 # production
 /build
 
+# database
+/data/*.db
+/data/*.db-*
+
+# uploads (keep folder, ignore files)
+/public/uploads/**
+!/public/uploads/.gitkeep
+
 # misc
 .DS_Store
 *.pem
